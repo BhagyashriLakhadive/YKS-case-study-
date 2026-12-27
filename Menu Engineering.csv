@@ -1,0 +1,898 @@
+,Item Name,Unit Rate,Sale Item Qty,Category,Price Range,Unit Profit,Total Profit,Menu Engineering Category
+0,ANGARA PANEER BALL MASALA,710,12,Sizzlers,High,142,1704,Star
+1,Aanar Boom,230,8,Beverages,Medium,46,368,Star
+2,Aerated Drinks,80,2030,Beverages,Low,16,32480,Star
+3,Aloo Gobi Masala,175,4,Main Course,Low,35,140,Plowhorse
+4,Aloo Methi Dry,175,1,Main Course,Low,35,35,Dog
+5,Aloo Methi Masala,175,0,Main Course,Low,35,0,Dog
+6,Aloo Methi Paratha,150,13,Roti,Low,30,390,Star
+7,Aloo Pudina Paratha,150,3,Roti,Low,30,90,Plowhorse
+8,American Chopsy,410,1,Starters,Medium,82,82,Dog
+9,Apple Pie,150,4,Desserts,Low,30,120,Plowhorse
+10,Apple Pie With Ice Cream,280,42,Desserts,Medium,56,2352,Star
+11,Apple Pie With Ice Cream,310,22,Desserts,Medium,62,1364,Star
+12,Apple Pie With Ice Cream,350,2,Desserts,Medium,70,140,Dog
+13,BABY CORN CHILLI,650,2,JAIN SPECIAL SIZZLER,Medium,130,260,Puzzle
+14,BAKED CHEESE CAKE,250,3,Desserts,Medium,50,150,Plowhorse
+15,BBQ CHICKEN,399,1,CONTIENTAL,Medium,79.8,79.8,Dog
+16,BBQ COTTAGE CHEESE STEAK,499,5,CONTIENTAL,Medium,99.8,499,Star
+17,BBQ MANCHURIAN,650,41,BBQ,Medium,130,5330,Star
+18,BBQ PANEER JAIN,710,3,JAIN SPECIAL SIZZLER,High,142,426,Star
+19,BBQ Paneer Fingers,760,17,BBQ,High,152,2584,Star
+20,BBQ Paneer Steak,790,1,BBQ,High,158,158,Dog
+21,BBQ Veg Manchurian Dry,300,1,BBQ,Medium,60,60,Dog
+22,BBQ/Jamaican Chicken Sausage Sizzler,750,1,Sizzlers,High,150,150,Dog
+23,BBQ/Jamaican Chicken Sizzler,800,127,Sizzlers,High,160,20320,Star
+24,BBQ/Jamaican Chicken Square Sizzler,810,80,Sizzlers,High,162,12960,Star
+25,BBQ/Jamaican Exotic Vegetable Sizzler,750,21,Sizzlers,High,150,3150,Star
+26,BBQ/Jamaican Fish Surmai,840,5,Sizzlers,High,168,840,Star
+27,BBQ/Jamaican Lamb Chops,850,6,Sizzlers,High,170,1020,Star
+28,BBQ/Jamaican Lamb Filet,840,14,Sizzlers,High,168,2352,Star
+29,BBQ/Jamaican Paneer Sizzler,690,13,Sizzlers,High,138,1794,Star
+30,BBQ/Jamaican Paneer Square Sizzler,710,69,Sizzlers,High,142,9798,Star
+31,BBQ/Jamaican Sizzling Chicken,780,15,Sizzlers,High,156,2340,Star
+32,BBQ/Jamaican Tiger Prawns,870,12,Sizzlers,High,174,2088,Star
+33,BLACK COFFEE,50,1,Beverages,Low,10,10,Dog
+34,BOILED EGG,80,7,Starters,Low,16,112,Plowhorse
+35,BROWNIE MILK SHAKE,200,37,Beverages,Low,40,1480,Star
+36,BUTTER NAAN,70,23,Others,Low,14,322,Star
+37,BUTTER ROTI,40,61,Others,Low,8,488,Star
+38,Baby Corn Chilli,720,27,Sizzlers,High,144,3888,Star
+39,Baby Corn Masala,310,1,Main Course,Medium,62,62,Dog
+40,Baby Surmai Sizzler,970,2,Sizzlers,High,194,388,Puzzle
+41,Baby Surmai Sizzler,999,67,Sizzlers,High,199.8,13386.6,Star
+42,Baby Surmai Starter,799,7,Tandoori Starters,High,159.8,1118.6,Star
+43,Basa Tikka Starter,500,1,Starters,Medium,100,100,Dog
+44,Basil Apple Sangria,230,42,Mocktails,Medium,46,1932,Star
+45,Bbq Chicken,770,547,BBQ,High,154,84238,Star
+46,Bbq Chicken Salami,700,3,BBQ,High,140,420,Star
+47,Bbq Chicken Sausage,700,8,BBQ,High,140,1120,Star
+48,Bbq Chicken Square,750,635,BBQ,High,150,95250,Star
+49,Bbq Chicken Square,910,1,BBQ,High,182,182,Dog
+50,Bbq Exotic Vegetables,710,389,BBQ,High,142,55238,Star
+51,Bbq Fish,800,29,BBQ,High,160,4640,Star
+52,Bbq Lamb Chops,800,10,BBQ,High,160,1600,Star
+53,Bbq Lamb Fillet,780,50,BBQ,High,156,7800,Star
+54,Bbq Paneer,670,26,BBQ,High,134,3484,Star
+55,Bbq Paneer Square,690,1014,BBQ,High,138,139932,Star
+56,Bbq Paneer Square,870,1,BBQ,High,174,174,Dog
+57,Bbq Sizzling Chicken,730,51,BBQ,High,146,7446,Star
+58,Bbq Tiger Prawns,820,67,BBQ,High,164,10988,Star
+59,Beans Sprout And Vegetable Salad,250,8,Salads,Medium,50,400,Star
+60,Beauty Lady,230,22,Mocktails,Medium,46,1012,Star
+61,Biryani Rice,190,2,Rice and Biryani,Low,38,76,Dog
+62,Boo Boo Special,210,227,Mocktails,Low,42,9534,Star
+63,Boo Boo Special,240,170,Mocktails,Medium,48,8160,Star
+64,Botanist Silling,230,3,Mocktails,Medium,46,138,Plowhorse
+65,Brownie,250,6,Desserts,Medium,50,300,Star
+66,Brownie With Ice Cream,270,49,Desserts,Medium,54,2646,Star
+67,Brownie With Ice Cream,310,17,Desserts,Medium,62,1054,Star
+68,Butter Chicken (Full),610,2,Main Course,Medium,122,244,Puzzle
+69,Butter Chicken (Half),390,6,Main Course,Medium,78,468,Star
+70,Butter Kulcha,70,1,Roti,Low,14,14,Dog
+71,Butter Milk,90,10,Beverages,Low,18,180,Plowhorse
+72,Butter Naan,70,18,Others,Low,14,252,Star
+73,Butter Paratha,70,3,Others,Low,14,42,Plowhorse
+74,Butter Roti,40,131,Others,Low,8,1048,Star
+75,Butter Roti,55,3,Indian Breads,Low,11,33,Plowhorse
+76,Butter Roti,70,49,Others,Low,14,686,Star
+77,Butterscotch Ice Cream,200,25,Desserts,Low,40,1000,Star
+78,Butterscotch Ice Cream,240,17,Desserts,Medium,48,816,Star
+79,CAKE HALF KG,350,2,Desserts,Medium,70,140,Dog
+80,CAKE HALF KG,400,1,Desserts,Medium,80,80,Dog
+81,CARAMEL BROWNIE,250,11,Mocktails,Medium,50,550,Star
+82,CHEESE CHERRY PINEAPPLE,200,1,Starters,Low,40,40,Dog
+83,CHEESE CHERRY PINEAPPLE,250,3,Starters,Medium,50,150,Plowhorse
+84,CHICKEN BIRYANI,360,33,Others,Medium,72,2376,Star
+85,CHICKEN PASTA,410,15,Starters,Medium,82,1230,Star
+86,CHICKEN PASTA,510,11,Starters,Medium,102,1122,Star
+87,CHICKEN SANTA FE SALAD,399,5,CONTIENTAL,Medium,79.8,399,Star
+88,CHOCO LAVA CAKE,280,47,Desserts,Medium,56,2632,Star
+89,COTTAGE CHEESE SALAD,369,3,CONTIENTAL,Medium,73.8,221.4,Star
+90,COTTAGE CHEESE STEAK,680,3,Sizzlers,High,136,408,Star
+91,CRAZY VEGGIE CUTLET,650,9,Sizzlers,Medium,130,1170,Star
+92,CURD,80,1,Starters,Low,16,16,Dog
+93,Cajun Fried Fish,510,6,Starters,Medium,102,612,Star
+94,Caramel Brownie Milk Shake,250,9,Soft Beverages,Medium,50,450,Star
+95,Caramel Custard,250,222,Desserts,Medium,50,11100,Star
+96,Caramel Custard,280,145,Desserts,Medium,56,8120,Star
+97,Caramel Custard,340,1,Desserts,Medium,68,68,Dog
+98,Cauliflower Thai Pai,250,28,Starters,Medium,50,1400,Star
+99,Cheese Chilli Toast,250,16,Starters,Medium,50,800,Star
+100,Cheese Garlic Naan,180,7,Roti,Low,36,252,Star
+101,Cheese Naan,140,1,Roti,Low,28,28,Dog
+102,Cheese Topping Garlic Naan,220,1,Roti,Low,44,44,Dog
+103,Chicken 65,400,1,Starters,Medium,80,80,Dog
+104,Chicken Ala Kiev,850,5,chicken,High,170,850,Star
+105,Chicken Andhra Curry,350,2,Main Course,Medium,70,140,Dog
+106,Chicken Angara,330,23,Tandoori,Medium,66,1518,Star
+107,Chicken Angara,480,12,Tandoori,Medium,96,1152,Star
+108,Chicken Angara Masala,350,5,Main Course,Medium,70,350,Star
+109,Chicken Ball Masala,670,10,Sizzlers,High,134,1340,Star
+110,Chicken Ball Masala,710,6,Sizzlers,High,142,852,Star
+111,Chicken Banjara Kebab,480,58,Starters,Medium,96,5568,Star
+112,Chicken Black Bean Dry,450,7,Starters,Medium,90,630,Star
+113,Chicken Caesars Salad,300,16,Salads,Medium,60,960,Star
+114,Chicken Caesars Salad,330,12,Salads,Medium,66,792,Star
+115,Chicken Chakori,330,1,Tandoori,Medium,66,66,Dog
+116,Chicken Chilli,470,33,Starters,Medium,94,3102,Star
+117,Chicken Chilli,490,22,Starters,Medium,98,2156,Star
+118,Chicken Chilli,630,85,Sizzlers,Medium,126,10710,Star
+119,Chicken Chilli,670,59,Sizzlers,High,134,7906,Star
+120,Chicken Chilly Milly Kebab,340,1,Tandoori,Medium,68,68,Dog
+121,Chicken Chinatown,780,260,Sizzlers,High,156,40560,Star
+122,Chicken Chinatown,830,141,Sizzlers,High,166,23406,Star
+123,Chicken Cigar Roll,480,21,Starters,Medium,96,2016,Star
+124,Chicken Clear Soup,220,24,Soups,Low,44,1056,Star
+125,Chicken Clear Soup,240,12,Soups,Medium,48,576,Star
+126,Chicken Dum Biryani,390,9,Rice and Biryani,Medium,78,702,Star
+127,Chicken Fried Rice/Noodles,320,92,Others,Medium,64,5888,Star
+128,Chicken Handi,450,2,Indian Mains,Medium,90,180,Dog
+129,Chicken Handi half,430,5,Others,Medium,86,430,Star
+130,Chicken Hangama Kebab,330,3,Tandoori,Medium,66,198,Plowhorse
+131,Chicken Hariyali Kebab,330,2,Tandoori,Medium,66,132,Dog
+132,Chicken Hawaiian Salad,270,5,Salads,Medium,54,270,Star
+133,Chicken Hot And Sour Soup,230,10,Soups,Medium,46,460,Star
+134,Chicken Hot And Sour Soup,250,14,Soups,Medium,50,700,Star
+135,Chicken Hyderabadi Biryani,370,1,Rice and Biryani,Medium,74,74,Dog
+136,Chicken Hyderabadi Biryani,410,4,Rice and Biryani,Medium,82,328,Star
+137,Chicken Italian Salad,280,2,Soups and Salads,Medium,56,112,Dog
+138,Chicken Kala Sukka,250,8,Starters,Medium,50,400,Star
+139,Chicken Kebab Masala,700,19,Sizzlers,High,140,2660,Star
+140,Chicken Kebab Masala,760,82,Sizzlers,High,152,12464,Star
+141,Chicken Lahori,350,1,Main Course,Medium,70,70,Dog
+142,Chicken Lawabdar,350,3,Main Course,Medium,70,210,Plowhorse
+143,Chicken Lemon Coriander Soup,240,50,Soups,Medium,48,2400,Star
+144,Chicken Lemon Coriander Soup,260,36,Soups,Medium,52,1872,Star
+145,Chicken Lemon Coriander Soup,320,1,Soups,Medium,64,64,Dog
+146,Chicken Lollipop,330,116,Starters,Medium,66,7656,Star
+147,Chicken Lollipop,350,107,Starters,Medium,70,7490,Star
+148,Chicken Lung Fung Soup,240,34,Soups,Medium,48,1632,Star
+149,Chicken Lung Fung Soup,260,28,Soups,Medium,52,1456,Star
+150,Chicken Lung Fung Soup,320,1,Soups,Medium,64,64,Dog
+151,Chicken Malai Kebab,330,9,Tandoori,Medium,66,594,Star
+152,Chicken Malai Kebab,410,2,Tandoori,Medium,82,164,Dog
+153,Chicken Malwani Handi (Full),630,2,Main Course,Medium,126,252,Puzzle
+154,Chicken Malwani Handi (Half),430,1,Main Course,Medium,86,86,Dog
+155,Chicken Manchow Soup,240,188,Soups,Medium,48,9024,Star
+156,Chicken Manchow Soup,260,78,Soups,Medium,52,4056,Star
+157,Chicken Manchow Soup,310,1,Soups,Medium,62,62,Dog
+158,Chicken Manchurian,610,39,Sizzlers,Medium,122,4758,Star
+159,Chicken Manchurian,650,37,Sizzlers,Medium,130,4810,Star
+160,Chicken Manchurian Dry,450,13,Starters,Medium,90,1170,Star
+161,Chicken Manchurian Gravy,450,3,Starters,Medium,90,270,Star
+162,Chicken Mangalore Curry,350,2,Main Course,Medium,70,140,Dog
+163,Chicken Mexicana,760,28,Sizzlers,High,152,4256,Star
+164,Chicken Mexicana,810,33,Sizzlers,High,162,5346,Star
+165,Chicken Mixed Grill,790,169,Sizzlers,High,158,26702,Star
+166,Chicken Mixed Grill,840,83,Sizzlers,High,168,13944,Star
+167,Chicken Nachos Chips,350,23,Starters,Medium,70,1610,Star
+168,Chicken Nachos Chips,380,28,Starters,Medium,76,2128,Star
+169,Chicken Noodles And Mushroom Soup,240,13,Soups,Medium,48,624,Star
+170,Chicken Noodles And Mushroom Soup,260,7,Soups,Medium,52,364,Star
+171,Chicken Noodles And Mushroom Soup,320,5,Soups,Medium,64,320,Star
+172,Chicken Nuggets,310,77,Starters,Medium,62,4774,Star
+173,Chicken Nuggets,350,35,Starters,Medium,70,2450,Star
+174,Chicken Nuggets,400,1,Starters,Medium,80,80,Dog
+175,Chicken Pasta (Macroni),430,1,Pasta,Medium,86,86,Dog
+176,Chicken Pasta (Penne),430,11,Pasta,Medium,86,946,Star
+177,Chicken Peshwari,350,1,Main Course,Medium,70,70,Dog
+178,Chicken Piccata,670,24,Sizzlers,High,134,3216,Star
+179,Chicken Platter,1200,1,Tandoori,High,240,240,Puzzle
+180,Chicken Popcorn,450,21,Starters,Medium,90,1890,Star
+181,Chicken Red Pepper Chilli,450,15,Starters,Medium,90,1350,Star
+182,Chicken Reshmi,330,6,Tandoori,Medium,66,396,Star
+183,Chicken Reshmi Kadhai,350,5,Main Course,Medium,70,350,Star
+184,Chicken Reshmi Kebab,480,12,Starters,Medium,96,1152,Star
+185,Chicken Reshmi Kebab,750,28,Sizzlers,High,150,4200,Star
+186,Chicken Rice Basil Soup,280,4,Soups and Salads,Medium,56,224,Star
+187,Chicken Russian Salad,250,14,Salads,Medium,50,700,Star
+188,Chicken Russian Salad,270,7,Salads,Medium,54,378,Star
+189,Chicken Salami Masala,610,2,Sizzlers,Medium,122,244,Puzzle
+190,Chicken Salt And Pepper,400,20,Starters,Medium,80,1600,Star
+191,Chicken Salt And Pepper,440,10,Starters,Medium,88,880,Star
+192,Chicken Satellite,760,107,Sizzlers,High,152,16264,Star
+193,Chicken Satellite,790,215,Sizzlers,High,158,33970,Star
+194,Chicken Sausage,550,30,Sizzlers,Medium,110,3300,Star
+195,Chicken Sausage,590,24,Sizzlers,Medium,118,2832,Star
+196,Chicken Sausages And Chips,330,10,Starters,Medium,66,660,Star
+197,Chicken Sausages And Chips,360,2,Starters,Medium,72,144,Dog
+198,Chicken Sausages(Peri Peri),700,1,Starters,High,140,140,Dog
+199,Chicken Schezwan,660,33,Sizzlers,Medium,132,4356,Star
+200,Chicken Schezwan,700,17,Sizzlers,High,140,2380,Star
+201,Chicken Seekh Kebab Masala,370,2,Main Course,Medium,74,148,Dog
+202,Chicken Shashlik,740,217,Sizzlers,High,148,32116,Star
+203,Chicken Shashlik,780,245,Sizzlers,High,156,38220,Star
+204,Chicken Special,750,13,Sizzlers,High,150,1950,Star
+205,Chicken Special,790,118,Sizzlers,High,158,18644,Star
+206,Chicken Spring Roll,330,34,Starters,Medium,66,2244,Star
+207,Chicken Spring Roll,350,30,Starters,Medium,70,2100,Star
+208,Chicken Sweet Corn,220,45,Soups,Low,44,1980,Star
+209,Chicken Sweet Corn,240,28,Soups,Medium,48,1344,Star
+210,Chicken Tandoori Lolipop,330,13,Tandoori,Medium,66,858,Star
+211,Chicken Tandoori Lollipop,400,2,Tandoori,Medium,80,160,Dog
+212,Chicken Tangdi,410,2,Tandoori,Medium,82,164,Dog
+213,Chicken Tangdi Kebab,480,10,Starters,Medium,96,960,Star
+214,Chicken Tikka,400,47,Starters,Medium,80,3760,Star
+215,Chicken Tikka,480,16,Starters,Medium,96,1536,Star
+216,Chicken Tikka,670,182,Sizzlers,High,134,24388,Star
+217,Chicken Tikka,710,165,Sizzlers,High,142,23430,Star
+218,Chicken Tikka Biryani,400,4,Rice and Biryani,Medium,80,320,Star
+219,Chicken Tom Yum,230,17,Soups,Medium,46,782,Star
+220,Chicken Tom Yum,250,23,Soups,Medium,50,1150,Star
+221,Chicken Torri Dengo,580,20,Sizzlers,Medium,116,2320,Star
+222,Chicken Tum Yum Soup,230,9,Soups,Medium,46,414,Star
+223,Chicken Urmilla Kebab,550,24,Tandoori Starters,Medium,110,2640,Star
+224,Chicken green pepper soup,220,1,Soups,Low,44,44,Dog
+225,Chilli Garlic Potato,270,86,Starters,Medium,54,4644,Star
+226,Chilli Garlic Potato,310,51,Starters,Medium,62,3162,Star
+227,Chinese Spicy Tiny Prawns,470,4,Starters,Medium,94,376,Star
+228,Choco Lava Cake,280,33,Desserts,Medium,56,1848,Star
+229,Chocolate Brownie Milk Shake,250,6,Soft Beverages,Medium,50,300,Star
+230,Chocolate Ice Cream,200,22,Desserts,Low,40,880,Star
+231,Chocolate Ice Cream,240,6,Desserts,Medium,48,288,Star
+232,Chocolate Milk Shakes,230,21,Beverages,Medium,46,966,Star
+233,Citrus Glory,210,115,Mocktails,Low,42,4830,Star
+234,Citrus Glory,240,75,Mocktails,Medium,48,3600,Star
+235,Classic Margherita Pizza,320,1,Others,Medium,64,64,Dog
+236,Classic mocktails,349,12,Mocktails,Medium,69.8,837.6,Star
+237,Cleaning Charges,500,1,Others,Medium,100,100,Dog
+238,Cold Coffee,160,96,Beverages,Low,32,3072,Star
+239,Cold Coffee,180,31,Beverages,Low,36,1116,Star
+240,Cold Coffee With Ice Cream,190,41,Beverages,Low,38,1558,Star
+241,Cold Coffee With Ice Cream,210,5,Beverages,Low,42,210,Plowhorse
+242,Combination Non-Veg Fried Rice,450,1,Others,Medium,90,90,Dog
+243,Combination Veg Fried Rice,400,7,Others,Medium,80,560,Star
+244,Combination Veg Fried Rice,410,4,Others,Medium,82,328,Star
+245,Coral Sea,210,135,Mocktails,Low,42,5670,Star
+246,Coral Sea,240,67,Mocktails,Medium,48,3216,Star
+247,Coriander Chicken Special,780,1,Sizzlers,High,156,156,Dog
+248,Coriander Chicken Square,780,20,Sizzlers,High,156,3120,Star
+249,Coriander Chicken Square,820,20,Sizzlers,High,164,3280,Star
+250,Coriander Fish,740,5,Sizzlers,High,148,740,Star
+251,Coriander Fish,790,2,Sizzlers,High,158,316,Puzzle
+252,Coriander Lamb Shashlik,800,69,Sizzlers,High,160,11040,Star
+253,Coriander Lamb Shashlik,840,33,Sizzlers,High,168,5544,Star
+254,Coriander Paneer Square,670,22,Sizzlers,High,134,2948,Star
+255,Coriander Paneer Square,710,89,Sizzlers,High,142,12638,Star
+256,Coriander Prawns,790,2,Sizzlers,High,158,316,Puzzle
+257,Coriander Prawns,820,1,Sizzlers,High,164,164,Dog
+258,Corn Cheese Nuggets,290,343,Starters,Medium,58,19894,Star
+259,Corn Cheese Nuggets,310,67,Starters,Medium,62,4154,Star
+260,Corn cheese balls,290,84,Starters,Medium,58,4872,Star
+261,Corn cheese balls,310,121,Starters,Medium,62,7502,Star
+262,Cream Of Chicken,220,100,Soups,Low,44,4400,Star
+263,Cream Of Chicken,240,72,Soups,Medium,48,3456,Star
+264,Cream Of Chicken,290,1,Soups,Medium,58,58,Dog
+265,Crispy Chicken,300,21,Starters,Medium,60,1260,Star
+266,Crispy Chilly Potato,200,3,Starters,Low,40,120,Plowhorse
+267,Crispy Fried Chicken,430,45,Starters,Medium,86,3870,Star
+268,Crispy Fried Chicken,450,27,Starters,Medium,90,2430,Star
+269,Crunchy Chicken Starter,430,28,Starters,Medium,86,2408,Star
+270,Cucumber Twist,230,1,Mocktails,Medium,46,46,Dog
+271,Curd Rice,220,7,Rice and Biryani,Low,44,308,Star
+272,DECORATION,2000,1,Others,High,400,400,Puzzle
+273,DOWN STREET MOCKTAIL,230,7,Mocktails,Medium,46,322,Star
+274,DRAGON CHILLI PANEER,710,13,Sizzlers,High,142,1846,Star
+275,DRUMSTICK JUNGLEE KEBAB,490,2,Tandoori,Medium,98,196,Dog
+276,Daiquire Strawberry,230,15,Beverages,Medium,46,690,Star
+277,Dal Fry,180,32,Main Course,Low,36,1152,Star
+278,Dal Khichadi,240,38,Rice and Biryani,Medium,48,1824,Star
+279,Dal Kholapuri,210,1,Main Course,Low,42,42,Dog
+280,Dal Makhani,210,6,Main Course,Low,42,252,Star
+281,Dal Tadka,190,26,Main Course,Low,38,988,Star
+282,Diet Aerated Drinks,100,185,Beverages,Low,20,3700,Star
+283,Diet Aerated Drinks,120,136,Beverages,Low,24,3264,Star
+284,Down Street,250,3,Mocktails,Medium,50,150,Plowhorse
+285,EGG BHURJI,250,8,Starters,Medium,50,400,Star
+286,EXTRA CHICKEN,200,1,BBQ,Low,40,40,Dog
+287,EXTRA LAMB,300,1,mutton,Medium,60,60,Dog
+288,EXTRA MUSHROOMS,90,15,Others,Low,18,270,Star
+289,EXTRA TIGER PRAWNS,250,1,seafoods,Medium,50,50,Dog
+290,Egg Biryani,280,1,Rice and Biryani,Medium,56,56,Dog
+291,Egg Curry,260,2,Others,Medium,52,104,Dog
+292,Egg Fried Rice,300,8,Others,Medium,60,480,Star
+293,Egg Masala,260,2,Main Course,Medium,52,104,Dog
+294,Egg Omelet,150,7,Starters,Low,30,210,Plowhorse
+295,Egg Stuff Chicken,330,1,Tandoori,Medium,66,66,Dog
+296,Elixir Of YKS,250,1,Mocktails,Medium,50,50,Dog
+297,Elixir Of Yokoso,230,25,Mocktails,Medium,46,1150,Star
+298,Energy Drink,220,28,Beverages,Low,44,1232,Star
+299,English Vinglish,720,39,Sizzlers,High,144,5616,Star
+300,Exotic Vegetable Yokoso Special,450,9,Starters,Medium,90,810,Star
+301,Extra Brocolli,80,4,Others,Low,16,64,Plowhorse
+302,Extra Cheese,50,8,Others,Low,10,80,Plowhorse
+303,Extra Cheese,80,48,Others,Low,16,768,Star
+304,Extra Chicken,200,3,BBQ,Low,40,120,Plowhorse
+305,Extra Curd,80,1,Starters,Low,16,16,Dog
+306,Extra Fried Egg,80,19,Rice and Biryani,Low,16,304,Star
+307,Extra Mash Potato,200,53,Others,Low,40,2120,Star
+308,Extra Paneer,100,2,dairy,Low,20,40,Dog
+309,Extra Paneer (Grill),200,1,Salads,Low,40,40,Dog
+310,Extra Pineapple,40,14,Others,Low,8,112,Plowhorse
+311,Extra cutlet,100,6,Others,Low,20,120,Plowhorse
+312,Extra fried rice,80,5,Rice and Biryani,Low,16,80,Plowhorse
+313,FFISH POMFRET TANDOORI,780,2,Starters,High,156,312,Puzzle
+314,Family combo for 4,1499,2,Sizzlers,High,299.8,599.6,Puzzle
+315,Family nonveg combo for 4,1699,2,Sizzlers,High,339.8,679.6,Puzzle
+316,Fish And Chips,380,63,Starters,Medium,76,4788,Star
+317,Fish And Chips,400,43,Starters,Medium,80,3440,Star
+318,Fish And Chips,480,4,Starters,Medium,96,384,Star
+319,Fish Fingers,380,101,Starters,Medium,76,7676,Star
+320,Fish Fingers,420,29,Starters,Medium,84,2436,Star
+321,Fish Shashlik,760,39,Sizzlers,High,152,5928,Star
+322,Fish Shashlik,780,26,Sizzlers,High,156,4056,Star
+323,Fish Sizzler Pomfret,740,51,Sizzlers,High,148,7548,Star
+324,Fish Sizzler Pomfret,810,43,Sizzlers,High,162,6966,Star
+325,Fish Sizzler Surmai,730,248,Sizzlers,High,146,36208,Star
+326,Fish Sizzler Surmai,790,101,Sizzlers,High,158,15958,Star
+327,Fish Surami,840,2,Sizzlers,High,168,336,Puzzle
+328,Fish Tawa Fry (Surmai),450,7,Starters,Medium,90,630,Star
+329,Fish Tikka (Basa),690,6,Sizzlers,High,138,828,Star
+330,Fish Tikka (Basa),780,14,Sizzlers,High,156,2184,Star
+331,French Fries,220,252,Starters,Low,44,11088,Star
+332,French Fries,230,113,Starters,Medium,46,5198,Star
+333,French Kiss,210,285,Mocktails,Low,42,11970,Star
+334,French Kiss,240,144,Mocktails,Medium,48,6912,Star
+335,French fries special,250,27,Starters,Medium,50,1350,Star
+336,Fresh Lime Soda,110,1405,Beverages,Low,22,30910,Star
+337,Fresh Lime Soda,130,755,Beverages,Low,26,19630,Star
+338,Fresh Lime Water,110,34,Beverages,Low,22,748,Star
+339,Fresh Lime Water,130,12,Beverages,Low,26,312,Star
+340,Fried Ice Cream,270,152,Desserts,Medium,54,8208,Star
+341,Fried Ice Cream,290,59,Desserts,Medium,58,3422,Star
+342,Fruit Cocktail With Custard,230,6,Desserts,Medium,46,276,Star
+343,Fruit Cocktail With Ice Cream,220,26,Desserts,Low,44,1144,Star
+344,Fruit Juice,120,155,Beverages,Low,24,3720,Star
+345,Fry Papad,50,17,Starters,Low,10,170,Plowhorse
+346,GINGER ALE,100,58,Beverages,Low,20,1160,Star
+347,GINGER LEMON CHICKEN,480,4,Starters,Medium,96,384,Star
+348,Garden Cooler,210,194,Mocktails,Low,42,8148,Star
+349,Garden Cooler,240,80,Mocktails,Medium,48,3840,Star
+350,Garlic Bread,200,96,Starters,Low,40,3840,Star
+351,Garlic Bread,230,34,Starters,Medium,46,1564,Star
+352,Garlic Bread With Cheese,250,391,Starters,Medium,50,19550,Star
+353,Garlic Bread With Cheese,280,211,Starters,Medium,56,11816,Star
+354,Garlic Naan,120,2,Roti,Low,24,48,Dog
+355,Garlic Naan,160,11,Roti,Low,32,352,Star
+356,Golden Tiger Prawn,560,20,Starters,Medium,112,2240,Star
+357,Grape Margarita,210,54,Mocktails,Low,42,2268,Star
+358,Grape Margarita,240,17,Mocktails,Medium,48,816,Star
+359,Green Salad,200,23,Salads,Low,40,920,Star
+360,Green Salad,220,15,Salads,Low,44,660,Star
+361,Grill Surmai,730,0,Starters,High,146,0,Dog
+362,Grilled Bbq Chicken Wings,410,59,Starters,Medium,82,4838,Star
+363,Grilled Bbq Chicken Wings,440,40,Starters,Medium,88,3520,Star
+364,Grilled Chicken And Chips,370,93,Starters,Medium,74,6882,Star
+365,Grilled Chicken And Chips,380,42,Starters,Medium,76,3192,Star
+366,Grilled Chicken Salad,300,3,Salads,Medium,60,180,Plowhorse
+367,Grilled Chicken Salami,610,13,Sizzlers,Medium,122,1586,Star
+368,Grilled Chicken Salami,630,5,Sizzlers,Medium,126,630,Star
+369,Grilled Chicken Salami And Chips,340,11,Starters,Medium,68,748,Star
+370,Grilled Chicken Salami And Chips,370,4,Starters,Medium,74,296,Star
+371,Grilled Chicken Steak,499,5,CONTIENTAL,Medium,99.8,499,Star
+372,Grilled Fish Basa,470,59,Starters,Medium,94,5546,Star
+373,Grilled Fish Basa,490,14,Starters,Medium,98,1372,Star
+374,Grilled Honey Fish,740,4,Sizzlers,High,148,592,Star
+375,Grilled Prawn,550,2,Starters,Medium,110,220,Puzzle
+376,Grilled Tiger Prawns,530,49,Starters,Medium,106,5194,Star
+377,Gulab jamun with Ice Cream,190,16,Desserts,Low,38,608,Star
+378,Half Tandoori Chicken,460,34,Starters,Medium,92,3128,Star
+379,Hara Bara Kebab,175,1,Starters,Low,35,35,Dog
+380,Hawaiian Garden,210,0,Mocktails,Low,42,0,Dog
+381,Hazelnut Cheesecake,250,46,Desserts,Medium,50,2300,Star
+382,Honey Noodles With Ice Cream,280,40,Desserts,Medium,56,2240,Star
+383,Honey Noodles With Ice Cream,310,8,Desserts,Medium,62,496,Star
+384,IND CHCIKEN TIKKA,330,1,INDIAN NON VEG TANDOORI,Medium,66,66,Dog
+385,IND RESHMI KEBAB,330,0,INDIAN NON VEG TANDOORI,Medium,66,0,Dog
+386,INDIAN BANJARA KEBAB,330,1,Starters,Medium,66,66,Dog
+387,INDIAN PANNER ANGARA KABEB,280,1,Starters,Medium,56,56,Dog
+388,INDIAN TANDOORI CHICKEN FULL,460,1,INDIAN NON VEG TANDOORI,Medium,92,92,Dog
+389,In Italiano Sauce,620,74,Sizzlers,Medium,124,9176,Star
+390,In Italiano Sauce,660,100,Sizzlers,Medium,132,13200,Star
+391,JAPANESE CHICKEN SALAD,300,7,Salads,Medium,60,420,Star
+392,JAPANESE CHICKEN SALAD,320,8,Salads,Medium,64,512,Star
+393,Jamaican Chicken Salami,700,2,Jamaican,High,140,280,Puzzle
+394,Jamaican Chicken Sausages,740,1,Jamaican,High,148,148,Dog
+395,Jamaican Chicken Square,680,90,Jamaican,High,136,12240,Star
+396,Jamaican Exotic Vegetable,710,91,Jamaican,High,142,12922,Star
+397,Jamaican Fish,800,5,Jamaican,High,160,800,Star
+398,Jamaican Jerk Chicken,770,293,Jamaican,High,154,45122,Star
+399,Jamaican Lamb Chops,800,5,Jamaican,High,160,800,Star
+400,Jamaican Lamb Fillet,780,10,Jamaican,High,156,1560,Star
+401,Jamaican Paneer,670,12,Jamaican,High,134,1608,Star
+402,Jamaican Paneer Square,690,58,Jamaican,High,138,8004,Star
+403,Jamaican Sizzling Chicken,720,15,Jamaican,High,144,2160,Star
+404,Jamaican Tiger Prawns,820,12,Jamaican,High,164,1968,Star
+405,Japanese Mery,210,79,Mocktails,Low,42,3318,Star
+406,Japanese Mery,240,68,Mocktails,Medium,48,3264,Star
+407,Jeera Rice,180,1,Rice and Biryani,Low,36,36,Dog
+408,Jeera Rice (Full),150,15,Rice and Biryani,Low,30,450,Star
+409,Jeera Rice (Half),90,12,Rice and Biryani,Low,18,216,Plowhorse
+410,Jeera Soda,150,64,Soft Beverages,Low,30,1920,Star
+411,Julian Chicken With Honey And Ginger,630,10,Sizzlers,Medium,126,1260,Star
+412,Julienne Chicken With Honey And Ginger,630,33,Sizzlers,Medium,126,4158,Star
+413,KAKRI TWIST,230,1,Beverages,Medium,46,46,Dog
+414,KINLEY MINERAL WATER,20,27,Beverages,Low,4,108,Plowhorse
+415,Kaju Masala,300,1,Main Course,Medium,60,60,Dog
+416,Kakri Twist,230,5,Beverages,Medium,46,230,Star
+417,Kesar Pista Ice Cream,200,9,Desserts,Low,40,360,Star
+418,Kesar Pista Ice Cream,240,2,Desserts,Medium,48,96,Dog
+419,Kheema Paratha,260,2,Roti,Medium,52,104,Dog
+420,Kiwi Cooler,210,171,Mocktails,Low,42,7182,Star
+421,Kiwi Cooler,240,89,Mocktails,Medium,48,4272,Star
+422,Kiwi Margarita,210,14,Mocktails,Low,42,588,Star
+423,Kiwi Margarita,240,7,Mocktails,Medium,48,336,Star
+424,Kulcha,60,1,Roti,Low,12,12,Dog
+425,Kung Pao Chicken,430,38,Starters,Medium,86,3268,Star
+426,Kung Pao Chicken,450,35,Starters,Medium,90,3150,Star
+427,LAMB FILLET MIGNON,559,2,CONTIENTAL,Medium,111.8,223.6,Puzzle
+428,Lachha Paratha,70,10,Roti,Low,14,140,Plowhorse
+429,Lamb Chilli,740,7,Sizzlers,High,148,1036,Star
+430,Lamb Chilli,790,8,Sizzlers,High,158,1264,Star
+431,Lamb Chop,820,9,Sizzlers,High,164,1476,Star
+432,Lamb Chop,850,12,Sizzlers,High,170,2040,Star
+433,Lamb Chop Tikka,800,4,Sizzlers,High,160,640,Star
+434,Lamb Chop Tikka,830,3,Sizzlers,High,166,498,Star
+435,Lamb Chops With Mashed Potatoes,600,10,Starters,Medium,120,1200,Star
+436,Lamb Chops With Mashed Potatoes,630,2,Starters,Medium,126,252,Puzzle
+437,Lamb Fillet,710,15,Sizzlers,High,142,2130,Star
+438,Lamb Fillet,750,33,Sizzlers,High,150,4950,Star
+439,Lamb Fillet With Mash Potato,570,10,Starters,Medium,114,1140,Star
+440,Lamb Fillet With Mash Potato,600,7,Starters,Medium,120,840,Star
+441,Lamb Satellite,720,5,Sizzlers,High,144,720,Star
+442,Lamb Satellite,760,7,Sizzlers,High,152,1064,Star
+443,Lamb Shashlik,670,37,Sizzlers,High,134,4958,Star
+444,Lamb Shashlik,690,28,Sizzlers,High,138,3864,Star
+445,Lamb Steak With Chicken And Cheese,800,127,Sizzlers,High,160,20320,Star
+446,Lamb Steak With Chicken And Cheese,840,77,Sizzlers,High,168,12936,Star
+447,Lamb Steak With Chicken And Cheese,990,1,Sizzlers,High,198,198,Dog
+448,Lantern,210,21,Mocktails,Low,42,882,Star
+449,Lemon Chicken,350,4,Starters,Medium,70,280,Star
+450,Lemon Chicken,480,5,Starters,Medium,96,480,Star
+451,Lemon Grilled Chicken,760,239,Sizzlers,High,152,36328,Star
+452,Lemon Grilled Chicken,790,90,Sizzlers,High,158,14220,Star
+453,Lemon Iced Tea,99,13,Beverages,Low,19.8,257.4,Star
+454,Lemon Iced Tea,150,134,Beverages,Low,30,4020,Star
+455,Lemon Iced Tea,180,64,Beverages,Low,36,2304,Star
+456,Litchi Flavoured Soda,120,34,Beverages,Low,24,816,Star
+457,Litchi Flavoured Soda,140,28,Beverages,Low,28,784,Star
+458,Litchi With Ice Cream,230,2,Desserts,Medium,46,92,Dog
+459,MAGIC STEAK PANEER,680,6,Sizzlers,High,136,816,Star
+460,MASALA PAPAD,60,206,Starters,Low,12,2472,Star
+461,MOS (BREAST),650,56,Main Course,Medium,130,7280,Star
+462,MOS (CHOPS),750,4,Main Course,High,150,600,Star
+463,MOS (CHUNKS),650,69,Main Course,Medium,130,8970,Star
+464,MOS (FILLET),650,10,Main Course,Medium,130,1300,Star
+465,MOS (MIXED SEAFOOD),750,19,Main Course,High,150,2850,Star
+466,MOS (MUSHROOM),550,14,Main Course,Medium,110,1540,Star
+467,MOS (POMFRET),650,4,Main Course,Medium,130,520,Star
+468,MOS (Prawns),650,13,Main Course,Medium,130,1690,Star
+469,MOS (SALAMI),540,5,Main Course,Medium,108,540,Star
+470,MOS (SAUSAGES),540,5,Main Course,Medium,108,540,Star
+471,MOS (SURMAI),650,6,Main Course,Medium,130,780,Star
+472,MOS (cutlet),550,45,Main Course,Medium,110,4950,Star
+473,MOS (paneer),550,64,INDIAN MAIN VEG COURSE,Medium,110,7040,Star
+474,MOS Aerated Drinks,40,59,aerated drinks,Low,8,472,Star
+475,MOUNT MINT MOCTAIL,230,6,Mocktails,Medium,46,276,Star
+476,Macaroni And Cheese In Italiano Sauce,620,88,Sizzlers,Medium,124,10912,Star
+477,Macaroni And Cheese In Italiano Sauce,690,96,Sizzlers,High,138,13248,Star
+478,Macaroni Satellite,670,21,Sizzlers,High,134,2814,Star
+479,Macaroni Satellite,710,38,Sizzlers,High,142,5396,Star
+480,Malai Kulfi,200,88,Desserts,Low,40,3520,Star
+481,Malai Kulfi,240,65,Desserts,Medium,48,3120,Star
+482,Malaysian Exotic Vegetables,700,20,Sizzlers,High,140,2800,Star
+483,Malaysian Exotic Vegetables,750,19,Sizzlers,High,150,2850,Star
+484,Malaysian Grilled Chicken,740,93,Sizzlers,High,148,13764,Star
+485,Malaysian Grilled Chicken,780,273,Sizzlers,High,156,42588,Star
+486,Malaysian Grilled Chicken Salami,740,1,Sizzlers,High,148,148,Dog
+487,Malaysian Grilled Chicken Salami,780,1,Sizzlers,High,156,156,Dog
+488,Malaysian Grilled Fish,740,9,Sizzlers,High,148,1332,Star
+489,Malaysian Grilled Fish,820,7,Sizzlers,High,164,1148,Star
+490,Malaysian Grilled Prawns,790,7,Sizzlers,High,158,1106,Star
+491,Malaysian Grilled Prawns,850,12,Sizzlers,High,170,2040,Star
+492,Malaysian King Fish,900,1,seafoods,High,180,180,Dog
+493,Malaysian Lamb Fillet,820,3,Sizzlers,High,164,492,Star
+494,Malaysian Lamb Fillet,850,6,Sizzlers,High,170,1020,Star
+495,Malaysian Paneer Square,670,12,Sizzlers,High,134,1608,Star
+496,Mango Fruit Juice,120,23,Beverages,Low,24,552,Star
+497,Mango Fruit Juice,130,20,Beverages,Low,26,520,Star
+498,Manhattan Fries,290,90,Starters,Medium,58,5220,Star
+499,Manhattan Fries,310,31,Starters,Medium,62,1922,Star
+500,Margarita Litchi,210,24,Mocktails,Low,42,1008,Star
+501,Margarita Litchi,240,20,Mocktails,Medium,48,960,Star
+502,Margarita Watermelon,230,40,Mocktails,Medium,46,1840,Star
+503,Margarita Watermelon,240,38,Mocktails,Medium,48,1824,Star
+504,Masala Chicken Lollipop,400,2,Starters,Medium,80,160,Dog
+505,Masala Corn,80,1,Starters,Low,16,16,Dog
+506,Masala Paneer Shashlik,670,23,Sizzlers,High,134,3082,Star
+507,Masala Paneer Shashlik,710,6,Sizzlers,High,142,852,Star
+508,Medallion Grilled Chicken Salami,740,2,Sizzlers,High,148,296,Puzzle
+509,Medallion Mustard Chicken,740,3,Sizzlers,High,148,444,Star
+510,Melon Wives,210,282,Mocktails,Low,42,11844,Star
+511,Melon Wives,240,93,Mocktails,Medium,48,4464,Star
+512,Mexican Sheriff,730,21,Sizzlers,High,146,3066,Star
+513,Mexican Sheriff,770,29,Sizzlers,High,154,4466,Star
+514,Milk Shakes,200,25,Beverages,Low,40,1000,Star
+515,Milk Shakes,220,10,Beverages,Low,44,440,Star
+516,Mineral Water,50,7745,Beverages,Low,10,77450,Star
+517,Mineral water,30,235,WATER,Low,6,1410,Star
+518,Minestrone Soup,190,95,Soups,Low,38,3610,Star
+519,Minestrone Soup,220,61,Soups,Low,44,2684,Star
+520,Missi Roti,60,13,Roti,Low,12,156,Plowhorse
+521,Mix Veg,275,11,Main Course,Medium,55,605,Star
+522,Mix Veg Cutlet,750,405,Sizzlers,High,150,60750,Star
+523,Mix Veg Cutlet,780,200,Sizzlers,High,156,31200,Star
+524,Mixed Grill,740,14,Sizzlers,High,148,2072,Star
+525,Mixed Grill,790,7,Sizzlers,High,158,1106,Star
+526,Molten Lava,310,12,Desserts,Medium,62,744,Star
+527,Mount Mint,250,14,Mocktails,Medium,50,700,Star
+528,Murgh Banjara Handi (Half),300,1,Main Course,Medium,60,60,Dog
+529,Murgh Handi (Full),610,1,Main Course,Medium,122,122,Dog
+530,Murgh Handi (Half),410,1,Main Course,Medium,82,82,Dog
+531,Murgh Hyderabadi,350,4,Main Course,Medium,70,280,Star
+532,Murgh Kadai,350,2,Main Course,Medium,70,140,Dog
+533,Murgh Mussallam (Full),750,3,Main Course,High,150,450,Star
+534,Murgh Mussallam (Half),470,1,Main Course,Medium,94,94,Dog
+535,Murgh Tikka Masala,350,1,Main Course,Medium,70,70,Dog
+536,Mushroom Classic Creamy Soup,190,81,Soups,Low,38,3078,Star
+537,Mushroom Kebab Masala,690,193,Sizzlers,High,138,26634,Star
+538,Mushroom Kebab Masala,730,86,Sizzlers,High,146,12556,Star
+539,Mushroom Manchurian,620,19,Sizzlers,Medium,124,2356,Star
+540,Mushroom Tandoori,270,1,Tandoori,Medium,54,54,Dog
+541,Mushroom Tikka,380,38,Starters,Medium,76,2888,Star
+542,Mushroom Tikka,410,17,Starters,Medium,82,1394,Star
+543,Mutton Biryani,450,2,Rice and Biryani,Medium,90,180,Dog
+544,Mutton Dum Biryani,470,1,Rice and Biryani,Medium,94,94,Dog
+545,Mutton Handi (Full),840,1,Main Course,High,168,168,Dog
+546,Mutton Masala,410,1,Main Course,Medium,82,82,Dog
+547,Mutton Rogan Josh,410,1,Main Course,Medium,82,82,Dog
+548,NON VEG BRUNCH,899,32,Others,High,179.8,5753.6,Star
+549,NUT SUNDAY ICE CREAM,250,24,Desserts,Medium,50,1200,Star
+550,Naan,60,5,Roti,Low,12,60,Plowhorse
+551,Non Alcoholic Beverages (Beer),190,73,Beverages,Low,38,2774,Star
+552,Non Alcoholic Beverages (Wine),190,1,Beverages,Low,38,38,Dog
+553,Non Veg Gravy,210,1,Main Course,Low,42,42,Dog
+554,Non Veg Hot Pan,520,34,Starters,Medium,104,3536,Star
+555,Non Veg Spicy Thai Korean Soup,230,21,Soups,Medium,46,966,Star
+556,Nut Sundae Icecream,250,14,Desserts,Medium,50,700,Star
+557,ORANGE DAIQUIRI,230,7,Mocktails,Medium,46,322,Star
+558,Onion And Cheese Soup,190,237,Soups,Low,38,9006,Star
+559,Onion And Cheese Soup,220,124,Soups,Low,44,5456,Star
+560,Onion And Cheese Soup,270,2,Soups,Medium,54,108,Dog
+561,Orange Daiquiri,250,8,Mocktails,Medium,50,400,Star
+562,Orange Flavoured Soda,120,24,Beverages,Low,24,576,Star
+563,Orange Flavoured Soda,140,13,Beverages,Low,28,364,Star
+564,Orange Fruit Juice,120,24,Beverages,Low,24,576,Star
+565,Orange Fruit Juice,130,34,Beverages,Low,26,884,Star
+566,Oshow,210,33,Mocktails,Low,42,1386,Star
+567,Oshow,240,43,Mocktails,Medium,48,2064,Star
+568,PANEER BIRYANI,340,7,Jamaican,Medium,68,476,Star
+569,PINEAPPLE CURRENT,230,1,Beverages,Medium,46,46,Dog
+570,PRAWNS PASTA,430,1,Starters,Medium,86,86,Dog
+571,PRAWNS PASTA,480,4,Starters,Medium,96,384,Star
+572,Pain Killer,210,53,Mocktails,Low,42,2226,Star
+573,Palak Dal,190,1,Main Course,Low,38,38,Dog
+574,Palak Paneer,275,1,Main Course,Medium,55,55,Dog
+575,Paloma,230,45,Mocktails,Medium,46,2070,Star
+576,Pan Grilled Lemon Bt.Fish,559,3,Main Course,Medium,111.8,335.4,Star
+577,Pana Cota,250,11,Desserts,Medium,50,550,Star
+578,Paneer 65,350,0,Starters,Medium,70,0,Dog
+579,Paneer Aangara,280,16,Starters,Medium,56,896,Star
+580,Paneer Angara,410,27,Starters,Medium,82,2214,Star
+581,Paneer Angara,450,14,Starters,Medium,90,1260,Star
+582,Paneer Angara Kabeb,280,2,Tandoori,Medium,56,112,Dog
+583,Paneer Bhurji,300,12,Main Course,Medium,60,720,Star
+584,Paneer Butter Masala,300,15,Main Course,Medium,60,900,Star
+585,Paneer Chilli,340,93,Starters,Medium,68,6324,Star
+586,Paneer Chilli,360,4,Starters,Medium,72,288,Star
+587,Paneer Chilli,630,75,Sizzlers,Medium,126,9450,Star
+588,Paneer Chilli,660,65,Sizzlers,Medium,132,8580,Star
+589,Paneer Chilli DRY,360,38,Starters,Medium,72,2736,Star
+590,Paneer Gulnar,280,1,Tandoori,Medium,56,56,Dog
+591,Paneer Haryali,280,2,Tandoori,Medium,56,112,Dog
+592,Paneer Labadar,300,9,Main Course,Medium,60,540,Star
+593,Paneer Lazabab,270,4,Tandoori,Medium,54,216,Plowhorse
+594,Paneer Malai Kebab,320,4,INDIAN STARTER,Medium,64,256,Star
+595,Paneer Masala,300,3,Main Course,Medium,60,180,Plowhorse
+596,Paneer Mexicana,710,36,Sizzlers,High,142,5112,Star
+597,Paneer Mexicana,750,51,Sizzlers,High,150,7650,Star
+598,Paneer Nuggets,280,39,Starters,Medium,56,2184,Star
+599,Paneer Nuggets,320,40,Starters,Medium,64,2560,Star
+600,Paneer Pasanda,300,1,Main Course,Medium,60,60,Dog
+601,Paneer Reshmi,280,1,Tandoori,Medium,56,56,Dog
+602,Paneer Satellite,670,181,Sizzlers,High,134,24254,Star
+603,Paneer Satellite,700,176,Sizzlers,High,140,24640,Star
+604,Paneer Shashlik,660,94,Sizzlers,Medium,132,12408,Star
+605,Paneer Shashlik,690,120,Sizzlers,High,138,16560,Star
+606,Paneer Shashlik,840,2,Sizzlers,High,168,336,Puzzle
+607,Paneer Sizzler,690,1,Sizzlers,High,138,138,Dog
+608,Paneer Tika Masala,310,7,Main Course,Medium,62,434,Star
+609,Paneer Tikka,380,48,Starters,Medium,76,3648,Star
+610,Paneer Tikka,410,19,Starters,Medium,82,1558,Star
+611,Paneer Tikka,630,66,Sizzlers,Medium,126,8316,Star
+612,Paneer Tikka,670,139,Sizzlers,High,134,18626,Star
+613,Paneer Tikka Masala,350,2,Indian Mains,Medium,70,140,Dog
+614,Panna Mojito,230,68,Beverages,Medium,46,3128,Star
+615,Panna Mojito,250,25,Beverages,Medium,50,1250,Star
+616,Paratha,60,1,Roti,Low,12,12,Dog
+617,Party Package,550,43,Others,Medium,110,4730,Star
+618,Party Package,800,50,Others,High,160,8000,Star
+619,Passionate,210,137,Mocktails,Low,42,5754,Star
+620,Passionate,240,102,Mocktails,Medium,48,4896,Star
+621,Peach Iced Tea,150,162,Beverages,Low,30,4860,Star
+622,Peach Iced Tea,180,60,Beverages,Low,36,2160,Star
+623,Penne Chicken,410,19,Others,Medium,82,1558,Star
+624,Penne Pasta,350,82,Others,Medium,70,5740,Star
+625,Penne Prawns,480,1,Others,Medium,96,96,Dog
+626,Penne Veg,350,48,Others,Medium,70,3360,Star
+627,Pepper Chicken Pineapple,850,4,chicken,High,170,680,Star
+628,Peri Peri Chicken,780,20,Peri Peri Sauce,High,156,3120,Star
+629,Peri Peri Chicken Square,740,136,Sizzlers,High,148,20128,Star
+630,Peri Peri Chicken Square,790,79,Sizzlers,High,158,12482,Star
+631,Peri Peri French Fries,250,42,Starters,Medium,50,2100,Star
+632,Peri Peri Lamb Fillet,810,1,Peri Peri Sauce,High,162,162,Dog
+633,Peri Peri Lamb Square,760,1,Sizzlers,High,152,152,Dog
+634,Peri Peri Lamb Square,830,1,Sizzlers,High,166,166,Dog
+635,Peri Peri Paneer,670,18,Sizzlers,High,134,2412,Star
+636,Peri Peri Paneer,710,5,Sizzlers,High,142,710,Star
+637,Peri Peri Paneer Square,690,132,Sizzlers,High,138,18216,Star
+638,Peri Peri Paneer Square,730,34,Sizzlers,High,146,4964,Star
+639,Peri Peri Prawns,810,5,Sizzlers,High,162,810,Star
+640,Peri Peri Prawns,850,3,Sizzlers,High,170,510,Star
+641,Pineapple Current,230,46,Beverages,Medium,46,2116,Star
+642,Pineapple Current,250,64,Mocktails,Medium,50,3200,Star
+643,Pineapple Flavoured Soda,120,31,Beverages,Low,24,744,Star
+644,Pineapple Flavoured Soda,140,8,Beverages,Low,28,224,Star
+645,Pineapple Fruit Juice,120,20,Beverages,Low,24,480,Star
+646,Pineapple Fruit Juice,130,7,Beverages,Low,26,182,Plowhorse
+647,Pink Lady,210,83,Mocktails,Low,42,3486,Star
+648,Pink Lady,240,52,Mocktails,Medium,48,2496,Star
+649,Plain Chapati,20,153,Roti,Low,4,612,Star
+650,Plain Roti,35,325,Roti,Low,7,2275,Star
+651,Pomfret Tawa Fry,550,2,Starters,Medium,110,220,Puzzle
+652,Potato Croquettes,290,62,Starters,Medium,58,3596,Star
+653,Potato Croquettes,310,16,Starters,Medium,62,992,Star
+654,Prawns Butter Garlic,450,4,Starters,Medium,90,360,Star
+655,Prawns Butter Garlic,500,6,Non Veg Seafood,Medium,100,600,Star
+656,Prawns Manchow Soup,260,15,Soups,Medium,52,780,Star
+657,Prawns Manchow Soup,290,9,Soups,Medium,58,522,Star
+658,Prawns New Tawa,500,1,Non Veg Seafood,Medium,100,100,Dog
+659,Prawns Pasta (Penne),510,1,Pasta,Medium,102,102,Dog
+660,Prawns Red Pepper Chilli,510,27,Starters,Medium,102,2754,Star
+661,Prawns Red Pepper Chilli,540,16,Starters,Medium,108,1728,Star
+662,Prawns tikka starter,700,12,Starters,High,140,1680,Star
+663,Pudina Paneer Kebab,410,69,Starters,Medium,82,5658,Star
+664,Pudina Paneer Kebab,450,3,Starters,Medium,90,270,Star
+665,Red Wine Sangria,230,334,Mocktails,Medium,46,15364,Star
+666,Red Wine Sangria,250,11,Mocktails,Medium,50,550,Star
+667,Roasted Papad,30,72,Starters,Low,6,432,Star
+668,Roseberry Sangria,230,61,Mocktails,Medium,46,2806,Star
+669,Royalty Of YKS,250,152,Mocktails,Medium,50,7600,Star
+670,Royalty Of Yokoso,230,796,Mocktails,Medium,46,36616,Star
+671,SAFFRON BLOSSOM,230,10,Mocktails,Medium,46,460,Star
+672,SATVIK YKS SPECIAL,710,1,Main Course,High,142,142,Dog
+673,SEAFOOD BRUNCH,999,20,Others,High,199.8,3996,Star
+674,SPENCO WATER,25,166,WATER,Low,5,830,Star
+675,Santiago Tini,230,4,Mocktails,Medium,46,184,Plowhorse
+676,Sauteed Mushroom Garlic And Herbs,300,137,Starters,Medium,60,8220,Star
+677,Sauteed Mushroom Garlic And Herbs,340,43,Starters,Medium,68,2924,Star
+678,Schezwan Style Lamb,880,1,mutton,High,176,176,Dog
+679,Seafood Gumbo Soup,320,20,Soups and Salads,Medium,64,1280,Star
+680,Seafood Hotpan,620,10,Non Veg Seafood,Medium,124,1240,Star
+681,Seafood Mixed Grill,850,244,Sizzlers,High,170,41480,Star
+682,Seafood Mixed Grill,910,104,Sizzlers,High,182,18928,Star
+683,Sexy Smile,230,17,Mocktails,Medium,46,782,Star
+684,Shanghai Chicken,430,217,Starters,Medium,86,18662,Star
+685,Shanghai Chicken,450,92,Starters,Medium,90,8280,Star
+686,Shanghai Fish,450,9,Starters,Medium,90,810,Star
+687,Shanghai Fish,470,8,Starters,Medium,94,752,Star
+688,Shanghai Fried Chicken,450,2,Starters,Medium,90,180,Dog
+689,Shanghai Fried Prawns,470,21,Starters,Medium,94,1974,Star
+690,Shanghai Paneer,380,70,Starters,Medium,76,5320,Star
+691,Shanghai Paneer,400,231,Starters,Medium,80,18480,Star
+692,Shanghai Prawn,490,4,Starters,Medium,98,392,Star
+693,Sizzing Molten Lava,350,47,Desserts,Medium,70,3290,Star
+694,Sizzling Apple With Ice Cream,300,41,Desserts,Medium,60,2460,Star
+695,Sizzling Apple With Ice Cream,330,28,Desserts,Medium,66,1848,Star
+696,Sizzling Brownie With Ice Cream,300,798,Desserts,Medium,60,47880,Star
+697,Sizzling Brownie With Ice Cream,330,457,Desserts,Medium,66,30162,Star
+698,Sizzling Chicken,610,32,Sizzlers,Medium,122,3904,Star
+699,Sizzling Chicken,650,45,Sizzlers,Medium,130,5850,Star
+700,Sizzling Chicken,790,1,Sizzlers,High,158,158,Dog
+701,Sizzling Sokudo Wok,760,7,Others,High,152,1064,Star
+702,Soda Bottel 750 ML,100,155,Beverages,Low,20,3100,Star
+703,Spaghetti Prawns,480,1,Others,Medium,96,96,Dog
+704,Spaghetti Veg,350,0,Others,Medium,70,0,Dog
+705,Special mocktail,199,2,Mocktails,Low,39.8,79.6,Dog
+706,Special mocktails,199,16,Mocktails,Low,39.8,636.8,Star
+707,Special mocktails,599,2,Mocktails,Medium,119.8,239.6,Puzzle
+708,Spicy Chicken Salami,670,1,Sizzlers,High,134,134,Dog
+709,Spicy Chicken Salami,700,1,Sizzlers,High,140,140,Dog
+710,Spicy Chicken Sausage,670,21,Sizzlers,High,134,2814,Star
+711,Spicy Chicken Sausage,700,8,Sizzlers,High,140,1120,Star
+712,Spicy Chicken Square,710,48,Sizzlers,High,142,6816,Star
+713,Spicy Chicken Square,750,51,Sizzlers,High,150,7650,Star
+714,Spicy Fish Fillet,750,4,Sizzlers,High,150,600,Star
+715,Spicy Fish Fillet,790,8,Sizzlers,High,158,1264,Star
+716,Spicy Guava  Mery,230,77,Mocktails,Medium,46,3542,Star
+717,Spicy Lamb Square,750,11,Sizzlers,High,150,1650,Star
+718,Spicy Lamb Square,800,1,Sizzlers,High,160,160,Dog
+719,Spicy Lamb Square,830,3,Sizzlers,High,166,498,Star
+720,Spicy Paneer Square,730,12,Sizzlers,High,146,1752,Star
+721,Spicy Paneer Square,750,15,Sizzlers,High,150,2250,Star
+722,Spicy Tiger Prawns,820,11,Sizzlers,High,164,1804,Star
+723,Spicy Tiger Prawns,860,23,Sizzlers,High,172,3956,Star
+724,Spinach Classic Creamy Soup,190,36,Soups,Low,38,1368,Star
+725,Steam Rice (Full),130,3,Rice and Biryani,Low,26,78,Plowhorse
+726,Steam Rice (Half),80,14,Rice and Biryani,Low,16,224,Star
+727,Stir Fried Vegetables,300,29,Starters,Medium,60,1740,Star
+728,Stirred Fried Pepper Chicken,740,39,Sizzlers,High,148,5772,Star
+729,Stirred Fried Pepper Chicken,780,72,Sizzlers,High,156,11232,Star
+730,Strawberry Colada,210,11,Mocktails,Low,42,462,Star
+731,Strawberry Colada,240,3,Mocktails,Medium,48,144,Plowhorse
+732,Strawberry Ice Cream,160,16,Desserts,Low,32,512,Star
+733,Strawberry Ice Cream,210,4,Desserts,Low,42,168,Plowhorse
+734,Strawberry Lips,230,46,Mocktails,Medium,46,2116,Star
+735,Strawberry Lips,250,8,Mocktails,Medium,50,400,Star
+736,Stuff Paratha,150,1,Roti,Low,30,30,Dog
+737,Surmai Mangalorian Curry,530,1,Non Veg Seafood,Medium,106,106,Dog
+738,Surmai Tawa (Boneless),530,1,Non Veg Seafood,Medium,106,106,Dog
+739,Surmai Tikka,780,1,Starters,High,156,156,Dog
+740,Surmai Tikka Starter,580,38,Starters,Medium,116,4408,Star
+741,Surmai Tikka Starter,780,7,Starters,High,156,1092,Star
+742,Surmai fried rice,550,2,Rice and Biryani,Medium,110,220,Puzzle
+743,TEA / COFFEE,20,104,Beverages,Low,4,416,Star
+744,TEA / COFFEE,50,61,Beverages,Low,10,610,Star
+745,Tandoori Chat,250,1,Tandoori,Medium,50,50,Dog
+746,Tandoori Chicken,590,34,Starters,Medium,118,4012,Star
+747,Tandoori Chicken (Full),580,2,Tandoori,Medium,116,232,Puzzle
+748,Tandoori Chicken (Half),300,1,Tandoori,Medium,60,60,Dog
+749,Tandoori Chicken (Half),480,1,Tandoori,Medium,96,96,Dog
+750,Test Item,1,142,Others,Low,0.2,28.4,Plowhorse
+751,Thai Basil Chicken,400,36,Starters,Medium,80,2880,Star
+752,Thai Basil Chicken,440,33,Starters,Medium,88,2904,Star
+753,The Sokudo Wok,660,346,Others,Medium,132,45672,Star
+754,The Sokudo Wok,669,165,Others,Medium,133.8,22077,Star
+755,Tiger Prawn Masala,790,4,Sizzlers,High,158,632,Star
+756,Tiger Prawns,870,1,Sizzlers,High,174,174,Dog
+757,Tiger Prawns Chilli,790,11,Sizzlers,High,158,1738,Star
+758,Tiger Prawns Chilli,850,1,Sizzlers,High,170,170,Dog
+759,Tiger Prawns Chilli,990,1,Sizzlers,High,198,198,Dog
+760,Tiger Prawns Kebab Masala,810,53,Sizzlers,High,162,8586,Star
+761,Tiger Prawns Manchurian,790,2,Sizzlers,High,158,316,Puzzle
+762,Tiger Prawns Manchurian,850,5,Sizzlers,High,170,850,Star
+763,Tiger Prawns Shashlik,780,26,Sizzlers,High,156,4056,Star
+764,Tiger Prawns Shashlik,820,18,Sizzlers,High,164,2952,Star
+765,Tiger Prawns Shashlik,990,1,Sizzlers,High,198,198,Dog
+766,Tiger Prawns Tikka,780,20,Sizzlers,High,156,3120,Star
+767,Tiger Prawns Tikka,820,9,Sizzlers,High,164,1476,Star
+768,Tiger Prawns Tikka,990,1,Sizzlers,High,198,198,Dog
+769,Tiny Prawns Masala,760,3,Sizzlers,High,152,456,Star
+770,Tiny Prawns Masala,790,24,Sizzlers,High,158,3792,Star
+771,Tiramisu,220,184,Desserts,Low,44,8096,Star
+772,Tiramisu,250,115,Desserts,Medium,50,5750,Star
+773,Tiramisu,310,1,Desserts,Medium,62,62,Dog
+774,Tomato Classic Creamy Soup,190,154,Soups,Low,38,5852,Star
+775,Tossed Salad,220,28,Salads,Low,44,1232,Star
+776,Tossed Salad,240,13,Salads,Medium,48,624,Star
+777,Tropical Aqua,210,43,Mocktails,Low,42,1806,Star
+778,Tropical Aqua,240,46,Mocktails,Medium,48,2208,Star
+779,Tropical Itch,210,57,Mocktails,Low,42,2394,Star
+780,Tropical Itch,240,26,Mocktails,Medium,48,1248,Star
+781,VEG BHUNA MASALA,275,1,INDIAN MAIN VEG COURSE,Medium,55,55,Dog
+782,VEG BRUNCH,799,30,Others,High,159.8,4794,Star
+783,VEG NACHOS,250,18,Starters,Medium,50,900,Star
+784,VEG THARTHARAT,275,12,Others,Medium,55,660,Star
+785,Vanilla Ice Cream,160,45,Desserts,Low,32,1440,Star
+786,Vanilla Ice Cream,210,14,Desserts,Low,42,588,Star
+787,Vanilla Ice Cream Single Scoop,100,31,Desserts,Low,20,620,Star
+788,Vanilla Ice Cream With Hot Chocolate Sauce,230,25,Desserts,Medium,46,1150,Star
+789,Vanilla Ice Cream With Hot Chocolate Sauce,250,12,Desserts,Medium,50,600,Star
+790,Veg  Tum Yum Soup,200,22,Soups,Low,40,880,Star
+791,Veg Banjara Masala,300,2,Main Course,Medium,60,120,Dog
+792,Veg Basil Rice Soup,250,21,Soups and Salads,Medium,50,1050,Star
+793,Veg Biryani,290,28,Rice and Biryani,Medium,58,1624,Star
+794,Veg Caesar Salad,250,3,Salads,Medium,50,150,Plowhorse
+795,Veg Cigar Roll,310,190,Starters,Medium,62,11780,Star
+796,Veg Crispy,200,159,Starters,Low,40,6360,Star
+797,Veg Crispy,230,141,Starters,Medium,46,6486,Star
+798,Veg Crispy,280,1,Starters,Medium,56,56,Dog
+799,Veg Dewani Handi,275,6,Main Course,Medium,55,330,Star
+800,Veg Do Pyaza,200,3,Main Course,Low,40,120,Plowhorse
+801,Veg Fried Rice,300,96,Others,Medium,60,5760,Star
+802,Veg Fried Rice\Noodles,280,54,Others,Medium,56,3024,Star
+803,Veg Guna Masala,275,2,Main Course,Medium,55,110,Dog
+804,Veg Hot Pan,420,49,Starters,Medium,84,4116,Star
+805,Veg Italian Salad,230,9,Salads,Medium,46,414,Star
+806,Veg Italian Salad,250,5,Salads,Medium,50,250,Star
+807,Veg Kadai,200,6,Main Course,Low,40,240,Star
+808,Veg Kholapuri,275,4,Main Course,Medium,55,220,Star
+809,Veg Makhanwala,275,1,Main Course,Medium,55,55,Dog
+810,Veg Makhanwala,310,5,Main Course,Medium,62,310,Star
+811,Veg Manchow Soup,220,422,Soups,Low,44,18568,Star
+812,Veg Manchow Soup,240,252,Soups,Medium,48,12096,Star
+813,Veg Manchurian Dry,200,169,Starters,Low,40,6760,Star
+814,Veg Manchurian Gravy,350,35,Others,Medium,70,2450,Star
+815,Veg Pakoda,150,4,Starters,Low,30,120,Plowhorse
+816,Veg Pasta (Fusilli),390,6,Pasta,Medium,78,468,Star
+817,Veg Pasta (Macroni),390,24,Pasta,Medium,78,1872,Star
+818,Veg Pasta (Penne),390,96,Pasta,Medium,78,7488,Star
+819,Veg Pasta (Spaghetti),390,3,Pasta,Medium,78,234,Star
+820,Veg Platter,560,7,Tandoori,Medium,112,784,Star
+821,Veg Pulav,240,8,Rice and Biryani,Medium,48,384,Star
+822,Veg Russian Salad,230,36,Salads,Medium,46,1656,Star
+823,Veg Russian Salad,250,24,Salads,Medium,50,1200,Star
+824,Veg Schezwan Fingers,220,69,Starters,Low,44,3036,Star
+825,Veg Seekh Kebab,450,5,Tandoori Starters,Medium,90,450,Star
+826,Veg Sheek Kebab,270,3,Tandoori,Medium,54,162,Plowhorse
+827,Veg Spicy Thai Korean Soup,210,66,Soups,Low,42,2772,Star
+828,Veg Spicy Thai Korean Soup,250,83,Soups,Medium,50,4150,Star
+829,Veg Spring Roll,200,293,Starters,Low,40,11720,Star
+830,Veg Spring Roll,240,119,Starters,Medium,48,5712,Star
+831,Veg Tawa Masala,200,1,Main Course,Low,40,40,Dog
+832,Veg Thathrat,275,2,Main Course,Medium,55,110,Dog
+833,Veg Tom Yum Soup,200,63,Soups,Low,40,2520,Star
+834,Veg Tom Yum Soup,240,38,Soups,Medium,48,1824,Star
+835,Veg combo,799,1,Others,High,159.8,159.8,Dog
+836,Vegetable Ball Masala,550,19,Sizzlers,Medium,110,2090,Star
+837,Vegetable Ball Masala,610,2,Sizzlers,Medium,122,244,Puzzle
+838,Vegetable Ball Mexicana,610,50,Sizzlers,Medium,122,6100,Star
+839,Vegetable Chinatown,720,731,Sizzlers,High,144,105264,Star
+840,Vegetable Chinatown,770,215,Sizzlers,High,154,33110,Star
+841,Vegetable Classic Creamy Soup,190,47,Soups,Low,38,1786,Star
+842,Vegetable Classic Creamy Soup,220,53,Soups,Low,44,2332,Star
+843,Vegetable Clear Soup,190,31,Soups,Low,38,1178,Star
+844,Vegetable Clear Soup,220,21,Soups,Low,44,924,Star
+845,Vegetable Cutlet,200,58,Starters,Low,40,2320,Star
+846,Vegetable Cutlet,220,27,Starters,Low,44,1188,Star
+847,Vegetable Hot And Sour Soup,200,46,Soups,Low,40,1840,Star
+848,Vegetable Hot And Sour Soup,240,38,Soups,Medium,48,1824,Star
+849,Vegetable Lemon Coriander Soup,220,215,Soups,Low,44,9460,Star
+850,Vegetable Lemon Coriander Soup,240,143,Soups,Medium,48,6864,Star
+851,Vegetable Manchurian,560,110,Sizzlers,Medium,112,12320,Star
+852,Vegetable Manchurian,590,92,Sizzlers,Medium,118,10856,Star
+853,Vegetable Mix Grill,700,94,Sizzlers,High,140,13160,Star
+854,Vegetable Mix Grill,750,400,Sizzlers,High,150,60000,Star
+855,Vegetable Mix Grill,910,1,Sizzlers,High,182,182,Dog
+856,Vegetable Noodles And Mushroom Soup,190,34,Soups,Low,38,1292,Star
+857,Vegetable Noodles And Mushroom Soup,220,50,Soups,Low,44,2200,Star
+858,Vegetable Noodles And Mushroom Soup,290,1,Soups,Medium,58,58,Dog
+859,Vegetable Satellite,620,111,Sizzlers,Medium,124,13764,Star
+860,Vegetable Satellite,660,159,Sizzlers,Medium,132,20988,Star
+861,Vegetable Sizzler,490,87,Sizzlers,Medium,98,8526,Star
+862,Vegetable Sizzler,530,76,Sizzlers,Medium,106,8056,Star
+863,Vegetable Sizzler With Baked Beans,550,35,Sizzlers,Medium,110,3850,Star
+864,Vegetable Sizzler With Baked Beans,590,21,Sizzlers,Medium,118,2478,Star
+865,Vegetable Sizzler With Corn Cheese Cutlet,690,786,Sizzlers,High,138,108468,Star
+866,Vegetable Sizzler With Corn Cheese Cutlet,720,170,Sizzlers,High,144,24480,Star
+867,Vegetable Sizzler With Corn Cheese Cutlet,880,1,Sizzlers,High,176,176,Dog
+868,Vegetable Sizzler With Noodles And Cheese,620,1,Sizzlers,Medium,124,124,Dog
+869,Vegetable Sizzler With Noodles And Cheese,660,2,Sizzlers,Medium,132,264,Puzzle
+870,Vegetable Sizzler With Noodles And Mushroom,560,79,Sizzlers,Medium,112,8848,Star
+871,Vegetable Sizzler With Noodles And Mushroom,590,76,Sizzlers,Medium,118,8968,Star
+872,Vegetable Sizzler With Noodles And Mushroom,720,1,Sizzlers,High,144,144,Dog
+873,Vegetable Sizzler With Schezwan Cutlet,620,103,Sizzlers,Medium,124,12772,Star
+874,Vegetable Sizzler With Schezwan Cutlet,660,111,Sizzlers,Medium,132,14652,Star
+875,Vegetable Sweet Corn,190,88,Soups,Low,38,3344,Star
+876,Vegetable Sweet Corn,220,47,Soups,Low,44,2068,Star
+877,Vegetable Sweet Corn,270,1,Soups,Medium,54,54,Dog
+878,Veggie Delight,350,1,Others,Medium,70,70,Dog
+879,Veggies Special,770,84,Sizzlers,High,154,12936,Star
+880,Virgin Mojito,210,531,Mocktails,Low,42,22302,Star
+881,Virgin Mojito,240,250,Mocktails,Medium,48,12000,Star
+882,Virgin Pina Colada,210,287,Mocktails,Low,42,12054,Star
+883,Virgin Pina Colada,240,169,Mocktails,Medium,48,8112,Star
+884,White Wine Sangria,230,47,Mocktails,Medium,46,2162,Star
+885,YKS Non Veg Special,890,217,Sizzlers,High,178,38626,Star
+886,YKS SPECIAL JAIN SIZZLER,710,5,JAIN SPECIAL SIZZLER,High,142,710,Star
+887,Yks Chicken Special,550,1,Main Course,Medium,110,110,Dog
+888,Yks Special Kebab,500,1,Tandoori,Medium,100,100,Dog
+889,Yks Special Veg Sizzler,820,149,Sizzlers,High,164,24436,Star
+890,Yks Veg Special,350,6,Main Course,Medium,70,420,Star
+891,Yo Fizz,230,2,Mocktails,Medium,46,92,Dog
+892,Yokoso's Non Veg Special,890,341,Sizzlers,High,178,60698,Star
+893,Yokoso's Veg Special,770,17,Sizzlers,High,154,2618,Star
+894,Yokoso's Veg Special,850,218,Sizzlers,High,170,37060,Star
+895,Yokoso's Veg Special Peri Peri,750,5,Sizzlers,High,150,750,Star
+896,Zero Gravity Mery,210,1,Mocktails,Low,42,42,Dog
